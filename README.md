@@ -11,7 +11,7 @@ The motivation is to demonstrate how attention mechanisms address the informatio
 
 ### Key Features
 
-⭐ **Built From Scratch (No Pre-built NMT Libraries):**
+ **Built From Scratch (No Pre-built NMT Libraries):**
 - Entire model architecture implemented from scratch using only PyTorch core components
 - **NO external NMT frameworks** used (no Fairseq, HuggingFace Translation pipelines, OpenNMT, etc.)
 - All core components manually implemented:
@@ -22,7 +22,7 @@ The motivation is to demonstrate how attention mechanisms address the informatio
   - **Training Loop**: Custom training loop with gradient clipping, checkpointing, model saving
   - **Evaluation**: BLEU score calculation implemented from scratch
 
-💡 **Educational Purpose**: This project demonstrates how NMT systems work at a low level, rather than simply using black-box libraries.
+ **Educational Purpose**: This project demonstrates how NMT systems work at a low level, rather than simply using black-box libraries.
 
 ## 2. Dataset
 
@@ -382,8 +382,6 @@ All data files located in `dataNLP/`:
 - `test.ipynb` - Baseline model implementation and training
 - `attention.ipynb` - Attention model with Beam Search
 - `dataNLP/` - Training, validation, and test datasets
-- `BaoCao.md` - Full Vietnamese technical report
-- `chuong1.md` to `chuong7.md` - Detailed Vietnamese chapters
 
 ## References
 
